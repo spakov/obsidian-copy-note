@@ -1,0 +1,10 @@
+{
+	"id": "spakov-copy-note",
+	"name": "Copy Note",
+	"version": "0.1.0",
+	"minAppVersion": "1.5.0",
+	"description": "Right-click a note and choose Copy → Note to put it on the clipboard with its title, formatted for wherever you're pasting (Markdown, plain text, or rich text tuned for Outlook, Teams and Word).",
+	"author": "spakov",
+	"authorUrl": "https://github.com/spakov",
+	"isDesktopOnly": false
+}

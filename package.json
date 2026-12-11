@@ -1,0 +1,28 @@
+{
+  "name": "obsidian-copy-note",
+  "version": "0.1.0",
+  "description": "Obsidian plugin: copy a note with its title, formatted for where you paste it.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc --noEmit && node esbuild.config.mjs production",
+    "test": "rm -rf .test-build && esbuild tests/*.test.ts --bundle --platform=node --format=esm --outdir=.test-build --out-extension:.js=.mjs --log-level=warning && node --test .test-build/",
+    "version": "node version-bump.mjs && git add manifest.json versions.json"
+  },
+  "author": "spakov",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@types/markdown-it": "^14.2.0",
+    "@types/node": "^26.6.12",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.28.2",
+    "obsidian": "^1.16.0",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "markdown-it": "^15.0.3",
+    "markdown-it-footnote": "^4.0.0",
+    "markdown-it-mark": "^4.0.0"
+  }
+}
